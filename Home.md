@@ -5,16 +5,15 @@ This wiki serves as the central hub for all documentation related to the Python 
 ## Getting Started
 - [Installation](https://github.com/tarunsha009/python-code-quality-analyzer/wiki/Installation)
 - [Usage](https://github.com/tarunsha009/python-code-quality-analyzer/wiki/Usage-Page)
-- [Configuration](#configuration)
 
 ## Documentation
 - [Analyzers](https://github.com/tarunsha009/python-code-quality-analyzer/wiki/Analyzers-Page)
 - [Report Formats](https://github.com/tarunsha009/python-code-quality-analyzer/wiki/Report-Formats-Page)
 
 ## Contributing
-- [How to Contribute](#how-to-contribute)
-- [Code of Conduct](#code-of-conduct)
+- [How to Contribute](https://github.com/tarunsha009/python-code-quality-analyzer/blob/main/CONTRIBUTING.md)
+- [Code of Conduct](https://github.com/tarunsha009/python-code-quality-analyzer/blob/main/CODE_OF_CONDUCT.md)
 
 ## Additional Resources
-- [FAQ](#faq)
-- [Discussion](https://github.com/your-repo/discussions)
+- [FAQ](https://github.com/tarunsha009/python-code-quality-analyzer/discussions/categories/q-a)
+- [Discussion](https://github.com/tarunsha009/python-code-quality-analyzer/discussions)
